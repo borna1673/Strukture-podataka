@@ -1,0 +1,6 @@
+2026-9-23
+knjiga 1 9.99
+olovka 4 0.25
+papir 2 3.29
+kruh 1 1.99
+mlijeko 1 1.50

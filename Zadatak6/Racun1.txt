@@ -1,0 +1,5 @@
+2026 11 11
+kruh 3 1.99
+mlijeko 1 0.99
+paprika 3 0.70
+cokolada 4 1.20
